@@ -1,0 +1,7 @@
+{
+  "name": "NeuroSphere Sovereign Vault",
+  "description": "A unified ecosystem for sovereign identity and asset management, featuring TM Living Value, real-time currency conversion, and visual aura identity.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
